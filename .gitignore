@@ -22,17 +22,13 @@ dist/
 build/
 *.log
 
-# ===== Node / Next.js (frontend/) =====
+# ===== Node (frontend/) =====
 frontend/node_modules/
-frontend/.next/
-frontend/out/
-frontend/.env.local
-frontend/.env*.local
-frontend/next-env.d.ts
+frontend/dist/
+frontend/*.local
 frontend/npm-debug.log*
 frontend/yarn-debug.log*
 frontend/yarn-error.log*
-frontend/.turbo/
 frontend/coverage/
 
 # ===== OS / editor cruft =====
@@ -41,6 +37,9 @@ Thumbs.db
 .vscode/
 .idea/
 *.swp
+
+# ===== Local tooling output =====
+.playwright-mcp/
 
 # ===== AWS / Cedar / OpenSearch local artifacts =====
 *.tfstate

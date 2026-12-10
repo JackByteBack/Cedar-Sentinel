@@ -1,0 +1,41 @@
+{
+  "cedarVersion": "4.0",
+  "namespace": "CedarSentinel",
+  "entityTypes": {
+    "Agent": {
+      "shape": {
+        "attributes": {
+          "role": { "type": "String" },
+          "trustLevel": { "type": "String" }
+        }
+      }
+    },
+    "Record": {
+      "shape": {
+        "attributes": {
+          "owner": { "type": "EntityUID", "entityType": "Agent" }
+        }
+      }
+    },
+    "Order": {
+      "shape": {
+        "attributes": {
+          "owner": { "type": "EntityUID", "entityType": "Agent" }
+        }
+      }
+    },
+    "Resource": {
+      "shape": {
+        "attributes": {}
+      }
+    }
+  },
+  "actions": [
+    "ListBuckets",
+    "ReadLogs",
+    "ReadRecord",
+    "IssueRefund",
+    "DeleteDatabase",
+    "ModifyProduction"
+  ]
+}
